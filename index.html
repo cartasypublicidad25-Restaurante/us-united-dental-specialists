@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>United Dental Specialists — Dentist in Doral &amp; Miami Lakes, FL</title>
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<meta name="description" content="United Dental Specialists in Doral, FL. General and cosmetic dentistry, dental implants, Invisalign and teeth whitening. Request your visit online.">
+<style>
+:root{
+  /* Paleta clínica (lección 28-dic: celeste + blanco = calma/limpieza/confianza; acento coral = acción) */
+  --ink:#0c2a3a; --teal:#0b5d7a; --teal-dark:#08465c; --mint:#e4f5fa; --sand:#f5fafc;
+  --gold:#ff6b57; --white:#ffffff; --muted:#56707d; --line:#d6e8ef;
+  --radius:22px; --shadow:0 12px 34px rgba(12,42,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+.demo-bar{background:var(--ink);color:#fff;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.2px}
+.demo-bar b{color:#ffb3a6}
+header{position:sticky;top:0;z-index:50;background:rgba(245,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:52px;width:auto;display:block}
+nav.menu{display:flex;align-items:center;gap:18px}
+nav.menu a{text-decoration:none;font-size:14px;font-weight:600;color:var(--ink)}
+nav.menu a:hover{color:var(--teal)}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 10px;font-weight:700;font-size:12.5px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border:none;cursor:pointer;font-weight:700;font-family:inherit;border-radius:999px;padding:12px 18px;font-size:14.5px;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-wa{background:#1fa855;color:#fff;box-shadow:0 8px 18px rgba(31,168,85,.28)}
+.btn-primary{background:var(--gold);color:#fff;box-shadow:0 8px 18px rgba(255,107,87,.30)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.hero{padding:34px 0 22px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:7px;background:var(--mint);color:var(--teal-dark);font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.06;margin:0 0 14px;letter-spacing:-1.2px}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:17px;color:var(--muted);margin:0 0 22px;max-width:520px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:10px}
+.hero-photo{position:relative;max-width:330px;width:100%;margin:0 auto}
+.hero-photo .frame{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:#e3f1f6}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 8px}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 14px;font-size:13px;font-weight:600;display:flex;gap:9px;align-items:center}
+.trust i{font-style:normal;font-size:18px}
+section{padding:44px 0}
+.sec-head{max-width:640px;margin-bottom:26px}
+.kicker{color:var(--teal);text-transform:uppercase;font-weight:800;letter-spacing:1.4px;font-size:12px;margin:0 0 8px}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.12;margin:0 0 10px;letter-spacing:-.6px}
+.sec-head p{margin:0;color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0;overflow:hidden;box-shadow:0 4px 14px rgba(15,46,43,.04);display:flex;flex-direction:column;gap:0}
+.card-media{aspect-ratio:1/1;width:100%;overflow:hidden;background:linear-gradient(135deg,#e4f5fa,#c9e9f3);display:grid;place-items:center;font-size:60px}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;object-position:50% 50%}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .ic{width:44px;height:44px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:22px}
+.card h3{margin:4px 0 0;font-size:17.5px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card .tag{margin-top:auto;padding-top:10px;font-size:12px;font-weight:700;color:var(--teal-dark)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.photo-card{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:16/11;background:#d8ecf4}
+.photo-card img{width:100%;height:100%;object-fit:cover}
+.booking{background:var(--ink);color:#fff;border-radius:32px;padding:34px;display:grid;grid-template-columns:1fr 1.05fr;gap:30px;align-items:center;box-shadow:var(--shadow)}
+.booking .kicker{color:#ffb3a6}
+.booking h2{color:#fff}
+.booking p{color:#b8cfda;margin:0 0 16px}
+.booking small{color:#98b3c0;font-size:12px}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .full{grid-column:1/-1}
+label{font-size:12.5px;font-weight:700;display:block;margin-bottom:5px}
+input,select{width:100%;font:inherit;font-size:14.5px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#f8fcfe;color:var(--ink)}
+input:focus,select:focus{outline:2px solid rgba(11,93,122,.28);border-color:var(--teal)}
+form button{grid-column:1/-1;width:100%;padding:13px}
+.steps{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.steps div{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#d6e7ef}
+.steps b{background:rgba(255,107,87,.22);color:#ffb3a6;border-radius:9px;width:26px;height:26px;display:grid;place-items:center;flex:none;font-size:13px}
+.location{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch}
+.loc-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px}
+.loc-row{display:flex;gap:12px;align-items:flex-start}
+.loc-row .ic{width:40px;height:40px;border-radius:12px;background:var(--mint);display:grid;place-items:center;flex:none;font-size:19px}
+.loc-row b{display:block;font-size:14.5px}
+.loc-row span{color:var(--muted);font-size:13.5px}
+.map-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
+.map-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;padding:6px 6px 0}
+.map-head h3{margin:0;font-size:21px}
+.map-head p{margin:4px 0 0;color:var(--muted);font-size:13.5px;max-width:340px}
+.gmap{width:100%;height:300px;border:0;border-radius:16px;display:block;background:#e4f5fa}
+footer{padding:28px 0 40px;color:var(--muted);font-size:12.5px;text-align:center}
+footer b{color:var(--ink)}
+.sim-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}
+.sim-stage{position:relative;background:#0c2a3a;border-radius:26px;overflow:hidden;aspect-ratio:1/1;display:grid;place-items:center;box-shadow:var(--shadow)}
+.sim-stage canvas{width:100%;height:100%;object-fit:contain;display:block}
+.sim-empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#cfe3ee;text-align:center;padding:24px;cursor:pointer;background:radial-gradient(circle at 50% 40%, rgba(255,107,87,.18), transparent 58%)}
+.sim-empty b{font-size:20px;color:#fff}
+.sim-empty span{font-size:13.5px;max-width:290px;color:#b7cfdb}
+.sim-loading{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(12,42,58,.80);color:#fff;font-weight:700;font-size:14px;text-align:center;padding:20px}
+.sim-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 4px 14px rgba(12,42,58,.04)}
+.sim-upload{cursor:pointer;width:100%}
+.sim-ctrl{display:flex;flex-direction:column;gap:12px}
+.sim-ctrl label{font-size:13.5px;font-weight:700;display:flex;justify-content:space-between;gap:10px}
+.sim-ctrl input[type=range]{width:100%;accent-color:#ff6b57;padding:0}
+.sim-check{font-weight:600!important;font-size:13px!important;color:var(--muted);display:flex!important;justify-content:flex-start!important;gap:8px;align-items:center}
+.sim-check input{width:auto}
+.sim-actions{display:flex;gap:10px;flex-wrap:wrap}
+.sim-actions .btn{flex:1;min-width:125px}
+.sim-note{font-size:12px;color:var(--muted);margin:0}
+.sim-toast{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(12,42,58,.88);color:#fff;padding:10px 12px;border-radius:12px;font-size:12.5px;text-align:center;display:none;z-index:2}
+.cta-float{position:fixed;right:16px;bottom:18px;z-index:70;display:flex;flex-direction:column;align-items:center;gap:5px;width:92px;padding:11px 8px 10px;border-radius:24px;background:linear-gradient(160deg,#ff7a66,#ff5742);color:#fff;text-decoration:none;box-shadow:0 12px 30px rgba(255,87,66,.40);border:2px solid #fff;transition:transform .15s ease}
+.cta-float:hover{transform:translateY(-2px) scale(1.03)}
+.cta-tooth{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 10px rgba(0,0,0,.12)}
+.cta-tooth img{width:42px;height:auto;display:block}
+.cta-label{font-size:11.5px;font-weight:800;line-height:1.12;text-align:center;letter-spacing:.1px}
+@media (max-width:900px){
+  .hero-grid,.split,.booking,.location,.sim-wrap{grid-template-columns:1fr}
+  .services,.trust{grid-template-columns:repeat(2,1fr)}
+  nav.menu{display:none}
+  .hero-photo{max-width:270px}
+  .booking{padding:22px}
+}
+  @media (max-width:520px){
+  .trust{grid-template-columns:repeat(2,1fr);gap:8px}
+  .trust div{padding:10px 11px;font-size:12px;align-items:flex-start}
+  .services{grid-template-columns:1fr}
+  .card{flex-direction:row;align-items:stretch}
+  .card-media{width:112px;min-width:112px;aspect-ratio:1/1;font-size:38px}
+  .card-body{padding:13px 14px}
+  .card h3{font-size:16px;margin-top:0;line-height:1.2}
+  .card p{font-size:12.8px;line-height:1.45}
+  .card .tag{padding-top:6px;font-size:11.5px}
+  form{grid-template-columns:1fr}
+  .sim-panel{padding:16px}
+  .hero-photo{max-width:240px}
+  .brand img{height:44px}
+  .btn-wa.header-wa{display:none}
+  .cta-float{width:76px;padding:9px 6px 8px;border-radius:20px;right:10px;bottom:12px}
+  .cta-tooth{width:42px;height:42px}
+  .cta-tooth img{width:34px}
+  .cta-label{font-size:10px}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar"><b>FREE DEMO · CARTA VIVA</b> — sample page built with public information from your profile. This is not the official website. <span data-es>Te la personalizamos con tu logo y fotos.</span><span data-en>We can customize it with your logo and photos.</span></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="United Dental Specialists">
+      <img src="img/logo.svg" alt="United Dental Specialists — United Dental Specialists">
+    </a>
+    <nav class="menu">
+      <a href="#servicios" data-es>Servicios</a><a href="#servicios" data-en>Services</a>
+      <a href="#agendar" data-es>Agendar cita</a><a href="#agendar" data-en>Book now</a>
+      <a href="#ubicacion" data-es>Ubicación</a><a href="#ubicacion" data-en>Location</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">🦷 <span data-es>Dental care in Doral &amp; Miami Lakes, FL</span><span data-en>Dental care in Doral &amp; Miami Lakes, FL</span></span>
+        <h1 data-es>Your smile. <em>Our passion.</em></h1>
+        <h1 data-en>Your smile. <em>Our passion.</em></h1>
+        <p class="lead" data-es>Cuidado dental personalizado en Doral y Miami Lakes: implantes, odontología cosmética, Invisalign y odontología general.</p>
+        <p class="lead" data-en>Personalized dental care in Doral and Miami Lakes: implants, cosmetic dentistry, Invisalign and general dentistry.</p>
+      </div>
+      <div class="hero-photo">
+        <div class="frame"><img src="img/hero.jpg" alt="United Dental Specialists team"></div>
+      </div>
+    </div>
+    <div class="wrap trust">
+      <div><i>🦷</i><span data-es>Consulta y radiografía en un mismo lugar</span><span data-en>Check-up and x-ray in one place</span></div>
+      <div><i>🌎</i><span data-es>Atención en español e inglés</span><span data-en>Care in Spanish and English</span></div>
+      <div><i>📅</i><span data-es>Solicitud de cita en línea 24/7</span><span data-en>Online appointment request 24/7</span></div>
+      <div><i>💬</i><span data-es>Confirmación por WhatsApp</span><span data-en>Confirmation via WhatsApp</span></div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker" data-es>Servicios</p><p class="kicker" data-en>Services</p>
+        <h2 data-es>Lo que necesitas, en un solo lugar</h2><h2 data-en>Everything you need, in one place</h2>
+        <p data-es>Tratamientos que ya ofreces en United Dental Specialists. Cada servicio se valora en consulta para darte un plan claro.</p>
+        <p data-en>Treatments already offered at United Dental Specialists. Every service is evaluated at your consultation for a clear plan.</p>
+      </div>
+      <div class="services">
+        <article class="card">
+          <div class="card-media"><img src="img/consulta-sonrisa-square.jpg" alt="Healthy smile"></div>
+          <div class="card-body">
+            <h3 data-es>Odontología general y cosmética</h3><h3 data-en>General &amp; cosmetic dentistry</h3>
+            <p data-es>Cuidado dental integral y estético para toda la familia.</p>
+            <p data-en>Comprehensive and cosmetic dental care for the whole family.</p>
+            <span class="tag" data-es>Request your visit →</span><span class="tag" data-en>Request your visit →</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="img/radiografia-panoramica.jpg" alt="Dental x-ray"></div>
+          <div class="card-body">
+            <h3 data-es>Implantes dentales</h3><h3 data-en>Dental implants</h3>
+            <p data-es>Recupera tu sonrisa con implantes dentales.</p>
+            <p data-en>Restore your smile with dental implants.</p>
+            <span class="tag" data-es>Request your visit →</span><span class="tag" data-en>Request your visit →</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="img/blanqueamiento.jpg" alt="Teeth whitening"></div>
+          <div class="card-body">
+            <h3 data-es>Blanqueamiento dental</h3><h3 data-en>Teeth whitening</h3>
+            <p data-es>Tratamiento estético para una sonrisa más luminosa.</p>
+            <p data-en>Cosmetic treatment for a brighter, more luminous smile.</p>
+            <span class="tag" data-es>Ask about whitening →</span><span class="tag" data-en>Ask about whitening →</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="img/muela-juicio.jpg" alt="Dental treatment"></div>
+          <div class="card-body">
+            <h3 data-es>Endodoncia y extracciones</h3><h3 data-en>Root canals &amp; extractions</h3>
+            <p data-es>Tratamientos para aliviar el dolor y cuidar tu dentadura.</p>
+            <p data-en>Treatments to relieve pain and protect your teeth.</p>
+            <span class="tag" data-es>Request your visit →</span><span class="tag" data-en>Request your visit →</span>
+          </div>
+        </article>
+      </div>
+      <div class="split" style="margin-top:26px">
+        <div class="photo-card"><img src="img/blanqueamiento.jpg" alt="Tratamiento de blanqueamiento dental en United Dental Specialists"></div>
+        <div>
+          <p class="kicker" data-es>Sonrisa más blanca</p><p class="kicker" data-en>A brighter smile</p>
+          <h2 data-es>Blanqueamiento dental con atención personalizada</h2><h2 data-en>Teeth whitening with personalized care</h2>
+          <p style="color:var(--muted)" data-es>Pregunta por las promociones vigentes para ti y tu familia. El equipo de United Dental Specialists te acompaña antes, durante y después del tratamiento.</p>
+          <p style="color:var(--muted)" data-en>Ask about current promotions for you and your family. The United Dental Specialists team supports you before, during and after treatment.</p>
+          <a class="btn btn-primary" href="https://wa.me/13055936520?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20blanqueamiento%20dental" target="_blank" rel="noopener" data-es>Preguntar por WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/13055936520?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20blanqueamiento%20dental" target="_blank" rel="noopener" data-en>Ask on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="simulador">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker" data-es>Simulador de sonrisa</p><p class="kicker" data-en>Smile simulator</p>
+        <h2 data-es>¿Cómo se vería tu sonrisa más blanca?</h2><h2 data-en>How would your brighter smile look?</h2>
+        <p data-es>Sube una foto sonriendo de frente y mira una vista previa al instante. La foto se procesa en tu celular y no se envía a ningún servidor.</p>
+        <p data-en>Upload a front-facing smiling photo and see an instant preview. Your photo is processed on your phone and never sent to a server.</p>
+      </div>
+      <div class="sim-wrap">
+        <div class="sim-stage">
+          <canvas id="simCanvas" width="600" height="600"></canvas>
+          <div class="sim-empty" id="simEmpty">
+            <div style="font-size:34px">📷</div>
+            <b data-es>Sube tu foto sonriendo</b><b data-en>Upload your smiling photo</b>
+            <span data-es>Toca aquí para elegir una foto donde se vea tu sonrisa.</span><span data-en>Tap here to choose a photo where your smile is visible.</span>
+          </div>
+          <div class="sim-loading" id="simLoading"><span data-es>Cargando simulador…</span><span data-en>Loading simulator…</span></div>
+          <div class="sim-toast" id="simToast"></div>
+        </div>
+        <div class="sim-panel">
+          <label class="sim-upload btn btn-primary" for="simFile">📷 <span data-es>Subir mi foto</span><span data-en>Upload my photo</span><input id="simFile" type="file" accept="image/*" hidden></label>
+          <div id="simGoWrap" hidden>
+            <button class="btn btn-primary" id="simGo" type="button" style="width:100%;padding:15px 18px;font-size:16px">✨ <span data-es>Blanquear mi sonrisa</span><span data-en>Whiten my smile</span></button>
+          </div>
+          <div class="sim-ctrl" id="simCtrl" hidden>
+            <label><span data-es>Blanqueamiento</span><span data-en>Whitening</span><span id="simVal">70%</span></label>
+            <input id="simRange" type="range" min="0" max="100" value="70" aria-label="Blanqueamiento">
+            <label class="sim-check"><input id="simCompare" type="checkbox"> <span data-es>Ver foto original (antes)</span><span data-en>Show original photo (before)</span></label>
+            <div class="sim-actions">
+              <button class="btn btn-primary" id="simDownload" type="button"><span data-es>Descargar</span><span data-en>Download</span></button>
+              <a class="btn btn-wa" href="https://wa.me/13055936520?text=Hola%2C%20us%C3%A9%20el%20simulador%20de%20sonrisa%20y%20quiero%20agendar%20una%20cita%20dental" target="_blank" rel="noopener"><span data-es>Quiero mi cita</span><span data-en>Book my visit</span></a>
+            </div>
+          </div>
+          <p class="sim-note" data-es>Demo de blanqueamiento con fines ilustrativos. El resultado real y el diseño de sonrisa se valoran con el equipo de United Dental Specialists en consulta.</p>
+          <p class="sim-note" data-en>Illustrative whitening demo. Actual results and smile design are evaluated by the United Dental Specialists team in person.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agendar" style="padding-top:10px">
+    <div class="wrap">
+      <div class="booking">
+        <div>
+          <p class="kicker" data-es>Solicitud de cita</p><p class="kicker" data-en>Appointment request</p>
+          <h2 data-es>Solicita tu cita en línea</h2><h2 data-en>Request your appointment online</h2>
+          <p data-es>Elige el servicio y cuéntanos tu preferencia de horario. La fecha y la hora se confirman según la agenda de United Dental Specialists.</p>
+          <p data-en>Choose the service and tell us your preferred time. The date and time are confirmed according to United Dental Specialists’s schedule.</p>
+          <div class="steps">
+            <div><b>1</b><span data-es>Elige el servicio</span><span data-en>Choose the service</span></div>
+            <div><b>2</b><span data-es>Envía tu solicitud con tu preferencia de día u horario</span><span data-en>Send your request with your preferred day or time</span></div>
+            <div><b>3</b><span data-es>El equipo de United Dental Specialists revisa su agenda y te confirma por WhatsApp</span><span data-en>The United Dental Specialists team checks the schedule and confirms via WhatsApp</span></div>
+          </div>
+          <p style="margin-top:16px"><small data-es>Demo: la solicitud se envía por WhatsApp; la cita no queda confirmada hasta que la doctora revise su agenda. Para mostrar horarios disponibles en línea se conecta la agenda a su correo (Google Calendar / Cal.com).</small><small data-en>Demo: the request is sent via WhatsApp; the appointment is not confirmed until the doctor checks her schedule. To show available times online, the calendar is connected to her email (Google Calendar / Cal.com).</small></p>
+        </div>
+        <form id="bookForm" onsubmit="sendBooking(event)">
+          <div>
+            <label data-es>Nombre</label><label data-en>Name</label>
+            <input id="fName" required placeholder="Tu nombre" data-ph-es="Tu nombre" data-ph-en="Your name">
+          </div>
+          <div>
+            <label data-es>Teléfono</label><label data-en>Phone</label>
+            <input id="fPhone" required placeholder="Tu WhatsApp" data-ph-es="Tu WhatsApp" data-ph-en="Your WhatsApp">
+          </div>
+          <div class="full">
+            <label data-es>Servicio</label><label data-en>Service</label>
+            <select id="fService">
+              <option value="Odontología general y cosmética" data-en="General &amp; cosmetic dentistry">Odontología general y cosmética</option>
+              <option value="Implantes dentales" data-en="Dental implants">Implantes dentales</option>
+              <option value="Blanqueamiento dental" data-en="Teeth whitening">Blanqueamiento dental</option>
+              <option value="Endodoncia y extracciones" data-en="Root canals &amp; extractions">Endodoncia y extracciones</option>
+            </select>
+          </div>
+          <div class="full">
+            <label data-es>Preferencia de día u horario (opcional)</label><label data-en>Preferred day or time (optional)</label>
+            <input id="fPref" placeholder="Ej. entre semana por la tarde" data-ph-es="Ej. entre semana por la tarde" data-ph-en="e.g. weekday afternoons">
+          </div>
+          <button class="btn btn-wa" type="submit">💬 <span data-es>Enviar solicitud por WhatsApp</span><span data-en>Send request on WhatsApp</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacion">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker" data-es>Ubicación y contacto</p><p class="kicker" data-en>Location &amp; contact</p>
+        <h2 data-es>Estamos en Doral, FL</h2><h2 data-en>We are in Doral, FL</h2>
+      </div>
+      <div class="location">
+        <div class="loc-box">
+          <div class="loc-row"><div class="ic">📍</div><div><b data-es>Dirección</b><b data-en>Address</b><span data-es>10305 NW 41st St, Doral, FL 33178</span><span data-en>10305 NW 41st St, Doral, FL 33178</span></div></div>
+          <div class="loc-row"><div class="ic">📞</div><div><b data-es>Teléfono y WhatsApp</b><b data-en>Phone &amp; WhatsApp</b><span><a href="tel:+13055936520">+1 305-593-6520</a></span></div></div>
+          <div class="loc-row"><div class="ic">📷</div><div><b>Instagram</b><span><a href="https://www.instagram.com/uniteddentalspecialists/" target="_blank" rel="noopener">@uniteddentalspecialists</a></span></div></div>
+          <div class="loc-row"><div class="ic">🦷</div><div><b data-es>Atendido por</b><b data-en>Attended by</b><span>Equipo de United Dental Specialists</span></div></div>
+          <p style="color:var(--muted);font-size:12px;margin:4px 0 0" data-es>Dirección tomada de su perfil público; confírmala al agendar. Horarios por WhatsApp.</p>
+          <p style="color:var(--muted);font-size:12px;margin:4px 0 0" data-en>Address taken from the public profile; confirm when booking. Hours via WhatsApp.</p>
+        </div>
+        <div class="map-card">
+          <div class="map-head">
+            <div>
+              <h3 data-es>¿Cómo llegar?</h3><h3 data-en>Getting here</h3>
+              <p data-es>10305 NW 41st St, Doral, FL 33178</p>
+              <p data-en>10305 NW 41st St, Doral, FL 33178</p>
+            </div>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=10305+NW+41st+St,+Doral,+FL+33178" target="_blank" rel="noopener" data-es>Abrir en Google Maps</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=10305+NW+41st+St,+Doral,+FL+33178" target="_blank" rel="noopener" data-en>Open in Google Maps</a>
+          </div>
+          <iframe class="gmap" src="https://maps.google.com/maps?q=10305+NW+41st+St,+Doral,+FL+33178&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de ubicación en Google Maps" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p><b>United Dental Specialists</b> · United Dental Specialists · Doral, FL</p>
+      <p data-es>Demo gratuita hecha por <b>Carta Viva</b> con datos públicos del perfil de Instagram. No es la página oficial. ¿Quieres tu página así, con tu logo y tus fotos? WhatsApp +57 312 848 3775.</p>
+      <p data-en>Free demo made by <b>Carta Viva</b> using public information from the Instagram profile. This is not the official website. Want your page like this, with your logo and photos? WhatsApp +57 312 848 3775.</p>
+    </div>
+  </footer>
+</main>
+
+<a class="cta-float" href="#agendar" aria-label="Solicitar cita">
+  <span class="cta-tooth" aria-hidden="true">
+    <img src="img/muela-logo.png" alt="">
+  </span>
+  <span class="cta-label"><span data-es>Solicitar cita</span><span data-en>Request visit</span></span>
+</a>
+
+<script>
+let lang = 'en';
+const S = {
+  es: {phName:'Tu nombre', phPhone:'Tu WhatsApp', btn:'Enviar solicitud por WhatsApp', wa:'Hola, soy {name}. Quiero solicitar una cita dental en United Dental Specialists: {service}. Preferencia de día u horario: {pref}. ¿Qué disponibilidad tienen en la agenda de United Dental Specialists? Mi teléfono es {phone}.'},
+  en: {phName:'Your name', phPhone:'Your WhatsApp', btn:'Send request on WhatsApp', wa:'Hi, I am {name}. I would like to request a dental appointment at United Dental Specialists: {service}. Preferred day or time: {pref}. What availability does the United Dental Specialists team have? My phone is {phone}.'}
+};
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-es]:not(option)').forEach(e=>e.style.display = lang==='es'?'':'none');
+  document.querySelectorAll('[data-en]:not(option)').forEach(e=>e.style.display = lang==='en'?'':'none');
+  document.querySelectorAll('[data-ph-es]').forEach(e=>e.placeholder = lang==='es'?e.dataset.phEs:e.dataset.phEn);
+  const svc = document.getElementById('fService');
+  Array.from(svc.options).forEach(o=>{ if(o.dataset.en){ o.textContent = lang==='es'?o.dataset.es||o.textContent:o.dataset.en; } });
+  // keep Spanish labels stored
+  Array.from(svc.options).forEach(o=>{ if(!o.dataset.es) o.dataset.es = (o.value); });
+  document.getElementById('langBtn').textContent = lang==='es'?'EN':'ES';
+  const d = S[lang]; document.getElementById('fName').placeholder=d.phName; document.getElementById('fPhone').placeholder=d.phPhone;
+  document.querySelector('#bookForm button span').textContent = d.btn;
+}
+function toggleLang(){ lang = lang==='es'?'en':'es'; applyLang(); }
+function sendBooking(ev){
+  ev.preventDefault();
+  const name=document.getElementById('fName').value.trim();
+  const phone=document.getElementById('fPhone').value.trim();
+  const service=document.getElementById('fService').value;
+  const pref=document.getElementById('fPref').value.trim() || (lang==='es'?'la que tengan disponible':'whatever is available');
+  const msg = S[lang].wa.replace('{name}',name).replace('{service}',service).replace('{pref}',pref).replace('{phone}',phone);
+  window.open('https://wa.me/13055936520?text='+encodeURIComponent(msg),'_blank');
+}
+applyLang();
+</script>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const INNER_LIP = [78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95];
+let landmarker = null, imgBitmap = null, face = null, whiten = 70, showOriginal = false, active = false;
+const canvas = $('simCanvas'), ctx = canvas.getContext('2d');
+function setLoading(on){ $('simLoading').style.display = on ? 'flex' : 'none'; }
+function toast(msg){ const t = $('simToast'); if(!msg){ t.style.display='none'; return; } t.textContent = msg; t.style.display='block'; }
+async function getLandmarker(){
+  if(landmarker) return landmarker;
+  const { FilesetResolver, FaceLandmarker } = await import('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs');
+  const fileset = await FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm');
+  landmarker = await FaceLandmarker.createFromOptions(fileset, {
+    baseOptions: { modelAssetPath: 'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task', delegate: 'CPU' },
+    runningMode: 'IMAGE', numFaces: 1, outputFaceBlendshapes: false, outputFacialTransformationMatrixes: false
+  });
+  return landmarker;
+}
+function drawBase(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.fillStyle = '#0c2a3a'; ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.drawImage(imgBitmap,0,0,canvas.width,canvas.height);
+}
+function innerLipMask(lm,w,h){
+  const m = document.createElement('canvas'); m.width = w; m.height = h;
+  const mc = m.getContext('2d');
+  mc.filter = 'blur(2px)'; mc.fillStyle = '#fff'; mc.beginPath();
+  INNER_LIP.forEach((idx,i)=>{ const p = lm[idx]; const x = p.x*w, y = p.y*h; if(i) mc.lineTo(x,y); else mc.moveTo(x,y); });
+  mc.closePath(); mc.fill();
+  const d = mc.getImageData(0,0,w,h).data; const a = new Uint8ClampedArray(w*h);
+  for(let i=0;i<w*h;i++) a[i] = d[i*4+3];
+  return a;
+}
+function render(){
+  if(!imgBitmap) return;
+  drawBase();
+  if(!face || !active || showOriginal || whiten<=0) return;
+  const w = canvas.width, h = canvas.height; const lm = face.faceLandmarks[0];
+  const mask = innerLipMask(lm,w,h);
+  const img = ctx.getImageData(0,0,w,h); const d = img.data; const k = whiten/100;
+  for(let i=0;i<w*h;i++){
+    const ma = mask[i]; if(ma<8) continue;
+    const r = d[i*4], g = d[i*4+1], b = d[i*4+2];
+    const L = 0.299*r + 0.587*g + 0.114*b;
+    const redness = r - (g+b)/2;
+    const bright = Math.max(0, Math.min(1, (L-65)/55));
+    const notRed = Math.max(0, Math.min(1, (80-redness)/45));
+    const tooth = bright * notRed;
+    if(tooth<=0.05) continue;
+    const Y = Math.max(0, (r+g)/2 - b);
+    const lift = (255-L)*0.50*k;
+    const nr = r + lift + (L-r)*0.45*k + Y*0.22*k;
+    const ng = g + lift + (L-g)*0.45*k + Y*0.40*k;
+    const nb = b + lift + (L-b)*0.45*k + Y*1.05*k;
+    const mix = Math.min(1, ma/255) * tooth * (1 - Math.max(0, (L-225)/30)*0.6);
+    d[i*4]   = Math.max(0, Math.min(255, r + (nr-r)*mix));
+    d[i*4+1] = Math.max(0, Math.min(255, g + (ng-g)*mix));
+    d[i*4+2] = Math.max(0, Math.min(255, b + (nb-b)*mix));
+  }
+  ctx.putImageData(img,0,0);
+}
+async function processFile(file){
+  if(!file || !file.type.startsWith('image/')) return;
+  setLoading(true); toast('');
+  try{
+    const lm = await getLandmarker();
+    imgBitmap = await createImageBitmap(file);
+    const scale = Math.min(1, 900/Math.max(imgBitmap.width, imgBitmap.height));
+    canvas.width = Math.round(imgBitmap.width*scale);
+    canvas.height = Math.round(imgBitmap.height*scale);
+    active = false; showOriginal = false; whiten = 0;
+    $('simCompare').checked = false;
+    $('simCtrl').hidden = true;
+    $('simGoWrap').hidden = true;
+    drawBase();
+    const res = lm.detect(canvas);
+    face = (res && res.faceLandmarks && res.faceLandmarks.length) ? res : null;
+    $('simEmpty').style.display = 'none';
+    if(face){ $('simGoWrap').hidden = false; }
+    else { toast('No detectamos un rostro. Prueba con una foto de frente, con buena luz y sonriendo.'); }
+  }catch(err){
+    window.__simErr = String(err && err.stack || err);
+    console.error(err);
+    toast('No se pudo procesar la foto. Revisa tu conexión e intenta de nuevo.');
+    $('simEmpty').style.display = 'flex';
+  }
+  setLoading(false);
+}
+$('simFile').addEventListener('change', (e)=>{ const f = e.target.files && e.target.files[0]; if(f) processFile(f); e.target.value = ''; });
+$('simEmpty').addEventListener('click', ()=>$('simFile').click());
+$('simGo').addEventListener('click', ()=>{
+  if(!face){ toast('No detectamos un rostro. Prueba con otra foto de frente y sonriendo.'); return; }
+  active = true; whiten = +$('simRange').value; $('simVal').textContent = whiten + '%';
+  $('simGoWrap').hidden = true; $('simCtrl').hidden = false; toast('');
+  render();
+});
+$('simRange').addEventListener('input', (e)=>{ whiten = +e.target.value; $('simVal').textContent = whiten + '%'; if(active) render(); });
+$('simCompare').addEventListener('change', (e)=>{ showOriginal = e.target.checked; if(active) render(); });
+$('simDownload').addEventListener('click', ()=>{ if(!imgBitmap) return; canvas.toBlob((b)=>{ const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'dental-estrada-simulador.jpg'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000); }, 'image/jpeg', 0.92); });
+window.__simTestData = async (dataUrl)=>{ const blob = await (await fetch(dataUrl)).blob(); await processFile(blob); const g = $('simGo'); if(!$('simGoWrap').hidden) g.click(); };
+</script>
+</body>
+</html>
